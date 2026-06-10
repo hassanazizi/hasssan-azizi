@@ -1,0 +1,6 @@
+{
+  "name": "تلقینات ذهنی (Subliminal Mind)",
+  "description": "برنامه‌ای پیشرفته برای تقویت باورها و تاثیرگذاری بر ضمیر ناخودآگاه با پاپ‌آپ‌های شفاف و فرکانسی تصادفی - توسعه‌یافته توسط hassan azizi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
